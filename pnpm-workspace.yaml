@@ -1,11 +1,8 @@
 allowBuilds:
-  better-sqlite3: true
   core-js-pure: false
   dtrace-provider: false
   protobufjs: false
   re2: true
-
-dedupePeers: true
 
 strictPeerDependencies: true
 
