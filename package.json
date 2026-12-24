@@ -26,7 +26,7 @@
 		"preinstall": "npx only-allow pnpm"
 	},
 	"dependencies": {
-		"renovate": "44.264.1"
+		"renovate": "45.45.3"
 	},
 	"devDependencies": {}
 }
