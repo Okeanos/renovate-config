@@ -8,7 +8,7 @@
 	hadolint = { version = "2.17.0" }
 	lychee = { version = "0.24.2" }
 	markdownlint-cli2 = { version = "0.25.0" }
-	node = { version = "24" }
+	node = { version = "26" }
 	shellcheck = { version = "0.12.0" }
 	shfmt = { version = "3.15.0" }
 	tombi = { version = "1.12.1", platforms = { linux-arm64 = { checksum = "sha256:44cb07157f8638423b6c3f78f5f7c99286cbc2ff7c70d0de12f68039c4a63d61" }, linux-x64 = { checksum = "sha256:d7b4d8e8934e28fce9675e6bab8208c0f640867c1fffc32f611da0203c6b3f3c" } } }
