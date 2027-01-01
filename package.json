@@ -17,7 +17,7 @@
 		},
 		"packageManager": {
 			"name": "pnpm",
-			"version": "12.30.1",
+			"version": "12.31.0",
 			"onFail": "error"
 		}
 	},
@@ -26,7 +26,7 @@
 		"preinstall": "npx only-allow pnpm"
 	},
 	"dependencies": {
-		"renovate": "45.45.3"
+		"renovate": "45.57.3"
 	},
 	"devDependencies": {}
 }
